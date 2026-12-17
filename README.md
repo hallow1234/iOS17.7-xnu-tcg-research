@@ -13,7 +13,7 @@
 
 **apfs-seed-lab** —— 在 Linux/WSL 上生成可被真 XNU 内核挂载的 APFS Data 卷
 （本项目里唯一完整成功、独立成库的子模块）：
-`https://github.com/<YOUR_USERNAME>/apfs-seed-lab`（占位，建好子项目仓库后替换用户名）。
+`https://github.com/hallow1234/apfs-seed-lab`
 
 ## 关于 AI 生成 · AI-generated content
 
