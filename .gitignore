@@ -1,0 +1,28 @@
+# Build artifacts / Apple assets (never commit)
+*.macho
+*.dmg
+*.ipsw
+*.img4
+*.metallib
+*.bin
+*.vmdk
+*.raw
+*.symbols
+keys*.json
+
+# Python / caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Local run evidence (large / machine-specific)
+RUN_DIR/
+esp*/
+*.log
+
+# Personal identity / preferences (never commit)
+SOUL.md
+USER.md
+IDENTITY.md
+MEMORY.md
+BOOTSTRAP.md
